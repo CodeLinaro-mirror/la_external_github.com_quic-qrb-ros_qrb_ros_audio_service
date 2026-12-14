@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>qrb_ros_audio_common</name>
-  <version>1.0.4</version>
+  <version>1.0.5</version>
   <description>qrb ros audio common package</description>
   <maintainer email="ronghuiz@qti.qualcomm.com">Ronghui Zhu</maintainer>
   <license>BSD-3-Clause-Clear</license>

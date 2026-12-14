@@ -35,9 +35,9 @@ private:
   rclcpp_action::Client<AudioCommonAction>::SharedPtr playback_client_;
   rclcpp_action::Client<AudioCommonAction>::SharedPtr record_client_;
   rclcpp_action::Client<AudioCommonAction>::SendGoalOptions send_goal_options_;
-  rclcpp::CallbackGroup::SharedPtr playback_callback_group_{ nullptr };
-  rclcpp::CallbackGroup::SharedPtr record_callback_group_{ nullptr };
-  bool use_async_{ true };
+  rclcpp::CallbackGroup::SharedPtr playback_callback_group_{nullptr};
+  rclcpp::CallbackGroup::SharedPtr record_callback_group_{nullptr};
+  bool use_async_{true};
   rclcpp_action::ClientGoalHandle<AudioCommonAction>::WrappedResult send_and_wait(
       rclcpp_action::Client<AudioCommonAction>::SharedPtr client,
       std::shared_ptr<qrb_ros_audio_common_msgs::action::AudioCommon_Goal_<std::allocator<void>>>

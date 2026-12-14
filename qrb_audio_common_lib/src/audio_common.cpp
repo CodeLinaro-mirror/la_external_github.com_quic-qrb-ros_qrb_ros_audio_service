@@ -102,7 +102,7 @@ void CommonAudioStream::pulse_stream_update_timing_callback(pa_stream * stream,
   }
 
   Stream_Event_Data stream_event_data = {
-    .usec = usec - current_stream->start_usec,
+      .usec = usec - current_stream->start_usec,
   };
 
   current_stream->event_cb(StreamEvent::StreamTimestamp, stream_event_data, (void *)stream_handle);
