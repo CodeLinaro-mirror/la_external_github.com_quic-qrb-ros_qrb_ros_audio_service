@@ -19,13 +19,13 @@ namespace audio_common_lib
 {
 
 static const std::multimap<pa_sample_format_t, int> format_map{
-  { PA_SAMPLE_U8, SF_FORMAT_PCM_U8 },
-  { PA_SAMPLE_S16NE, SF_FORMAT_PCM_16 },
-  { PA_SAMPLE_S24NE, SF_FORMAT_PCM_24 },
-  { PA_SAMPLE_S32NE, SF_FORMAT_PCM_32 },
-  { PA_SAMPLE_ULAW, SF_FORMAT_ULAW },
-  { PA_SAMPLE_ALAW, SF_FORMAT_ALAW },
-  { PA_SAMPLE_FLOAT32NE, SF_FORMAT_FLOAT },
+    {PA_SAMPLE_U8, SF_FORMAT_PCM_U8},
+    {PA_SAMPLE_S16NE, SF_FORMAT_PCM_16},
+    {PA_SAMPLE_S24NE, SF_FORMAT_PCM_24},
+    {PA_SAMPLE_S32NE, SF_FORMAT_PCM_32},
+    {PA_SAMPLE_ULAW, SF_FORMAT_ULAW},
+    {PA_SAMPLE_ALAW, SF_FORMAT_ALAW},
+    {PA_SAMPLE_FLOAT32NE, SF_FORMAT_FLOAT},
 };
 
 CaptureStream::CaptureStream(string filepath, std::shared_ptr<pa_sample_spec> sample_spec)

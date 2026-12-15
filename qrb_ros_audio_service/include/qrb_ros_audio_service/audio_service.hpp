@@ -24,8 +24,8 @@ public:
   explicit AudioServer(const rclcpp::NodeOptions & options);
 
 private:
-  rclcpp::CallbackGroup::SharedPtr callback_group_{ nullptr };
-  rclcpp::Service<AudioService>::SharedPtr server_{ nullptr };
+  rclcpp::CallbackGroup::SharedPtr callback_group_{nullptr};
+  rclcpp::Service<AudioService>::SharedPtr server_{nullptr};
   void service_callback(const std::shared_ptr<rmw_request_id_t> request_header,
       const std::shared_ptr<AudioService::Request> request,
       std::shared_ptr<AudioService::Response> response);

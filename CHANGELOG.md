@@ -31,3 +31,8 @@
 - Add log to print latency.
 - Set pulseaudio record stream fragsize to 20 ms.
 - Contributors👉 Ronghui Zhu
+
+## 1.0.5 (2026-12-14)
+
+- Apply clang-format to fix code style check.
+- Contributors👉 Ronghui Zhu

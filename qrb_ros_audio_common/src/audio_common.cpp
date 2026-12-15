@@ -225,7 +225,7 @@ void AudioCommonNode::handle_accepted(const std::shared_ptr<GoalHandleStream> go
 {
   RCLCPP_INFO(rclcpp::get_logger("rclcpp"), "handle_accepted\n");
   using namespace std::placeholders;
-  std::thread{ std::bind(&AudioCommonNode::execute, this, _1), goal_handle }.detach();
+  std::thread{std::bind(&AudioCommonNode::execute, this, _1), goal_handle}.detach();
 }
 
 audio_stream_info AudioCommonNode::parse_stream_info(

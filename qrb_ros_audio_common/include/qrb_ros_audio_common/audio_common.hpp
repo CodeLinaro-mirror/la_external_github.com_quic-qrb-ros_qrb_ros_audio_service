@@ -101,7 +101,7 @@ private:
   std::unordered_map<uint32_t, LatencyStats> playback_latency_stats_;
   std::mutex latency_stats_mutex_;
   rclcpp::TimerBase::SharedPtr latency_log_timer_;
-  std::atomic<bool> latency_log_enabled_{ false };
+  std::atomic<bool> latency_log_enabled_{false};
   rclcpp::node_interfaces::OnSetParametersCallbackHandle::SharedPtr param_callback_handle_;
   std::chrono::steady_clock::time_point capture_data_ready_time_;
 };
